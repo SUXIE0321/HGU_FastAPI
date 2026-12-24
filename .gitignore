@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 敏感配置（.env 绝不提交）
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Streamlit / 日志 / 系统文件
+.streamlit/
+*.log
+.DS_Store
+Thumbs.db

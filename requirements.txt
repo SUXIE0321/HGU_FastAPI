@@ -1,0 +1,21 @@
+# Web 框架
+fastapi>=0.120.0
+uvicorn[standard]>=0.50.0
+pydantic>=2.14.0
+
+# 环境变量
+python-dotenv>=1.0.1
+
+# 大模型 SDK
+openai>=3.74.0
+langchain>=1.7.1
+langchain-core>=1.9.6
+langchain-openai>=1.8.11
+
+# 前端
+streamlit>=1.50.0
+requests>=2.32.0
+
+# 后续 RAG 阶段按需启用（体积较大，第一周暂不安装）
+# sentence-transformers>=6.2.0
+# torch>=2.0.0
