@@ -138,22 +138,6 @@ streamlit run frontend/streamlit_app.py
 | ⑧ | 多轮对话 | 先自我介绍，再追问"我叫什么" |
 | ⑨ | 重置对话 | 点击侧边栏"重置对话" |
 
-## 提交到 GitHub
-
-仓库地址：<https://github.com/SUXIE0321/HGU_FastAPI>
-
-```bash
-cd day04
-git init -b main
-git config user.name "SUXIE0321"
-git config user.email "251402034+SUXIE0321@users.noreply.github.com"
-git status                    # 确认 .env 未出现在待提交列表
-git add .
-git commit -m "🎉 智能客服系统"
-git remote add origin https://github.com/SUXIE0321/HGU_FastAPI.git
-git push -u origin main
-```
-
 ## 常见问题
 
 | 问题 | 解决方案 |
