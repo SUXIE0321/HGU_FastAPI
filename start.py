@@ -79,7 +79,8 @@ def main() -> int:
         backend = subprocess.Popen(backend_cmd, cwd=ROOT_DIR, env=env)
         processes.append(backend)
 
-        if not wait_for_service(f"{backend_url}/health"):
+        # 首次启动需要加载 Embedding 模型，等待时间适当放宽
+        if not wait_for_service(f"{backend_url}/health", timeout=120.0):
             print("❌ 后端启动失败，请检查端口是否被占用或依赖是否安装完整")
             return 1
 

@@ -11,12 +11,20 @@ env/
 # 敏感配置（.env 绝不提交）
 .env
 
+# Chroma 向量数据库（本地生成，可随时由知识库重建）
+chroma_db/
+chroma_db_test/
+chroma_db*/
+
+# 临时文件
+.tmp/
+
 # IDE
 .idea/
 .vscode/
 
-# Streamlit / 日志 / 系统文件
-.streamlit/
+# Streamlit 密钥 / 日志 / 系统文件
+.streamlit/secrets.toml
 *.log
 .DS_Store
 Thumbs.db
